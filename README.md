@@ -1,5 +1,7 @@
 # skill-factory
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Generator for creating complete OpenClaw skill scaffolding including boilerplate code and documentation.
 
 ## What It Does
